@@ -1,0 +1,49 @@
+channels:
+  - name: "VK"
+    reach: 12.5
+    ctr: 0.032
+    conversion_rate: 0.018
+    brand_awareness: 0.72
+    cost_per_click: 18.0
+
+  - name: "YANDEX.DIRECT"
+    reach: 8.3
+    ctr: 0.071
+    conversion_rate: 0.045
+    brand_awareness: 0.48
+    cost_per_click: 42.0
+
+  - name: "Instagram"
+    reach: 10.1
+    ctr: 0.028
+    conversion_rate: 0.022
+    brand_awareness: 0.85
+    cost_per_click: 25.0
+
+  - name: "YouTube"
+    reach: 15.0
+    ctr: 0.015
+    conversion_rate: 0.012
+    brand_awareness: 0.91
+    cost_per_click: 35.0
+
+  - name: "Email"
+    reach: 2.1
+    ctr: 0.055
+    conversion_rate: 0.062
+    brand_awareness: 0.35
+    cost_per_click: 4.0
+
+  - name: "SEO/Content"
+    reach: 6.8
+    ctr: 0.048
+    conversion_rate: 0.038
+    brand_awareness: 0.60
+    cost_per_click: 8.0
+
+weights:
+  reach: 0.20
+  ctr: 0.25
+  conversion_rate: 0.30
+  brand_awareness: 0.15
+  cost_efficiency: 0.10

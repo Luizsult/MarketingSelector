@@ -1,0 +1,74 @@
+{
+  "mcdm": {
+    "channel_names": [
+      "VK",
+      "YANDEX.DIRECT",
+      "Instagram",
+      "YouTube",
+      "Email",
+      "SEO/Content"
+    ],
+    "scores": [
+      0.3546661831171279,
+      0.5981476471773851,
+      0.3312056707677395,
+      0.3452433633083088,
+      0.6251701419104697,
+      0.5000265406644424
+    ],
+    "ranking": [
+      "Email",
+      "YANDEX.DIRECT",
+      "SEO/Content",
+      "VK",
+      "YouTube",
+      "Instagram"
+    ],
+    "distances_to_ideal": [
+      0.1842375569606097,
+      0.11703799137380494,
+      0.18330406786775846,
+      0.22101887410556198,
+      0.12193799633466643,
+      0.12662084409235794
+    ],
+    "distances_to_anti_ideal": [
+      0.10125431118683119,
+      0.174208260021089,
+      0.09077730491867284,
+      0.11653994045233354,
+      0.2033775934002923,
+      0.12663428721127445
+    ]
+  },
+  "game": {
+    "our_strategy_names": [
+      "digital_aggressive",
+      "balanced",
+      "content_led",
+      "traditional_heavy"
+    ],
+    "competitor_strategy_names": [
+      "price_war",
+      "quality_push",
+      "market_expansion",
+      "niche_focus"
+    ],
+    "row_strategy": [
+      0.10000000000000021,
+      0.8999999999999998,
+      0.0,
+      0.0
+    ],
+    "col_strategy": [
+      0.675,
+      0.32499999999999996,
+      0.0,
+      0.0
+    ],
+    "game_value": 0.93,
+    "recommended_strategy": "balanced"
+  },
+  "top_channel": "Email",
+  "recommended_budget_strategy": "balanced"
+}

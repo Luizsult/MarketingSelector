@@ -1,0 +1,22 @@
+# Zero-sum game: marketing budget allocation vs competitor response
+# Payoff = market share change (percentage points, positive = we gain)
+
+our_strategies:
+  - "digital_aggressive"   # 60% digital, 30% search, 10% traditional
+  - "balanced"             # 35% digital, 35% search, 30% traditional
+  - "content_led"          # 25% digital, 20% search, 55% content/SEO
+  - "traditional_heavy"    # 15% digital, 25% search, 60% traditional
+
+competitor_strategies:
+  - "price_war"            # competitor drops prices aggressively
+  - "quality_push"         # competitor invests in product quality/PR
+  - "market_expansion"     # competitor targets new segments
+  - "niche_focus"          # competitor retreats to core niche
+
+# Payoff matrix rows=our strategies, cols=competitor strategies
+# Values: expected market share gain (percentage points)
+payoff_matrix:
+  - [2.1,  -1.5,  3.2,  4.0]   # digital_aggressive
+  - [0.8,   1.2,  1.5,  2.1]   # balanced
+  - [-0.5,  2.8,  0.9,  1.7]   # content_led
+  - [-2.0,  0.5, -1.2,  0.3]   # traditional_heavy
